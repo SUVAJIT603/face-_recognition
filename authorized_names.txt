@@ -1,0 +1,3 @@
+# Put authorized LFW identity folder names below, one per line.
+# Example:
+# George_HW_Bush
